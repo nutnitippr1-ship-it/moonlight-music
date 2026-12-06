@@ -5,12 +5,12 @@
 :root{--navy:#0d1530;--navy2:#16214a;--gold:#d9b25f;--gold2:#f0d28a;--ivory:#f7f1e3;--mute:#b9bfd6;--r:18px}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--navy);color:var(--ivory);font:400 17px/1.7 Sarabun,sans-serif;-webkit-text-size-adjust:100%}
+body{background:var(--navy);color:var(--ivory);font:400 18px/1.7 Sarabun,sans-serif;-webkit-text-size-adjust:100%}
 h1,h2,h3{font-family:Prompt,sans-serif;line-height:1.35;font-weight:600}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px}
-.cin{font-family:Cinzel,serif;letter-spacing:.18em;color:var(--gold);font-size:14px;text-transform:uppercase}
+.cin{font-family:Cinzel,serif;letter-spacing:.18em;color:var(--gold);font-size:15px;text-transform:uppercase}
 a{color:inherit}
-.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1a2e;font:600 17px Prompt,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(217,178,95,.28)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1a2e;font:600 18px Prompt,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(217,178,95,.28)}
 .btn.ghost{background:none;border:1.5px solid var(--gold);color:var(--gold2);box-shadow:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -18,7 +18,7 @@ a{color:inherit}
 <style>
 .hero{position:relative;padding:56px 0 48px;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 0,#27356f 0,var(--navy) 65%)}
 .hero svg.stars{position:absolute;inset:0;width:100%;height:100%;opacity:.7;pointer-events:none}
-.hero h1{font-size:clamp(28px,6.8vw,42px);margin:14px 0 14px}
+.hero h1{font-size:clamp(30px,7.2vw,44px);margin:14px 0 14px}
 .hero h1 em{font-style:normal;color:var(--gold2)}
 .hero p.lead{color:var(--mute);max-width:520px;margin:0 auto 26px}
 .hero .btns{display:grid;gap:12px;max-width:340px;margin:0 auto}
@@ -30,9 +30,9 @@ a{color:inherit}
 @media(prefers-reduced-motion:no-preference){.hero .fan img{animation:fl 7s ease-in-out infinite}.hero .fan img:nth-child(2){animation-delay:-2s}.hero .fan img:nth-child(3){animation-delay:-4s}}
 @keyframes fl{50%{translate:0 -5px}}
 .sec h3+.sub{margin-top:10px}
-#mt-course .sub,#mt-course p.sub{font-size:17px!important;vertical-align:baseline!important;line-height:1.7!important}
+#mt-course .sub,#mt-course p.sub{font-size:18px!important;vertical-align:baseline!important;line-height:1.7!important}
 
-.hero .note{font-size:15px;color:var(--mute);margin-top:16px}
+.hero .note{font-size:16px;color:var(--mute);margin-top:16px}
 .moon{width:64px;height:64px;margin:0 auto 6px;display:block;animation:glow 6s ease-in-out infinite}
 @keyframes glow{50%{filter:drop-shadow(0 0 14px rgba(240,210,138,.6))}}
 </style>
@@ -55,14 +55,14 @@ a{color:inherit}
 
 <style>
 .sec{padding:52px 0}
-.sec h2{font-size:clamp(23px,5.3vw,30px);margin:8px 0 12px}
+.sec h2{font-size:clamp(25px,5.6vw,32px);margin:8px 0 12px}
 .sec p.sub{color:var(--mute);margin-bottom:24px}
 .alt{background:var(--navy2)}
 .cards{display:grid;gap:14px}
 .card{background:rgba(255,255,255,.05);border:1px solid rgba(217,178,95,.28);border-radius:var(--r);padding:20px}
-.card .ic{font-size:28px;line-height:1}
-.card h3{font-size:19px;margin:8px 0 4px;color:var(--gold2)}
-.card p{color:var(--mute);font-size:16px}
+.card .ic{font-size:30px;line-height:1}
+.card h3{font-size:20px;margin:8px 0 4px;color:var(--gold2)}
+.card p{color:var(--mute);font-size:17px}
 @media(min-width:700px){.cards.c2{grid-template-columns:1fr 1fr}}
 </style>
 <section class="sec"><div class="wrap">
@@ -79,9 +79,9 @@ a{color:inherit}
 <style>
 .inc{list-style:none;padding:0;display:grid;gap:12px}
 .inc li{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:var(--r);background:rgba(13,21,48,.6);border:1px solid rgba(255,255,255,.08)}
-.inc b{display:block;font:600 17px Prompt,sans-serif;color:var(--gold2)}
-.inc span{color:var(--mute);font-size:16px}
-.inc i{flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1a2e;display:grid;place-items:center;font:600 17px Cinzel,serif;font-style:normal}
+.inc b{display:block;font:600 18px Prompt,sans-serif;color:var(--gold2)}
+.inc span{color:var(--mute);font-size:17px}
+.inc i{flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1a2e;display:grid;place-items:center;font:600 18px Cinzel,serif;font-style:normal}
 </style>
 <section class="sec alt"><div class="wrap">
 <div class="cin">ในแต่ละบทมีอะไร</div>
@@ -101,20 +101,20 @@ a{color:inherit}
 <style>
 .lg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;list-style:none;padding:0;margin-top:18px}
 @media(min-width:620px){.lg{grid-template-columns:repeat(3,1fr)}}
-.lg li{min-height:64px;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);font-size:15px;line-height:1.4;color:var(--mute);display:flex;flex-direction:column;justify-content:center}
-.lg li b{font:600 13px Cinzel,serif;letter-spacing:.12em;color:var(--mute)}
+.lg li{min-height:64px;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);font-size:16px;line-height:1.4;color:var(--mute);display:flex;flex-direction:column;justify-content:center}
+.lg li b{font:600 14px Cinzel,serif;letter-spacing:.12em;color:var(--mute)}
 .lg li.ok{border-color:rgba(217,178,95,.6);background:rgba(217,178,95,.09);color:var(--ivory)}
 .lg li.ok b{color:var(--gold2)}
 .lg li.free{padding:0}.lg li.free a{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 12px;text-decoration:none;color:inherit;border-radius:14px}.lg li.free .tag{color:#1a1a2e;background:var(--gold2);border-radius:999px;padding:1px 10px;align-self:flex-start}
-.tag{display:inline-block;font:500 12px Prompt,sans-serif;margin-top:3px;color:var(--gold2)}
-.key{display:flex;gap:16px;font-size:15px;color:var(--mute);margin-top:6px;flex-wrap:wrap}
+.tag{display:inline-block;font:500 13px Prompt,sans-serif;margin-top:3px;color:var(--gold2)}
+.key{display:flex;gap:16px;font-size:16px;color:var(--mute);margin-top:6px;flex-wrap:wrap}
 .key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;border:1px solid rgba(255,255,255,.25)}
 .key .a::before{background:rgba(217,178,95,.5);border-color:var(--gold)}
 </style>
 <section class="sec" id="lessons"><div class="wrap">
 <div class="cin">78 Cards</div>
 <h2>บทเรียนทั้งหมด</h2>
-<h3 style="font-size:18px;color:var(--gold2);margin-bottom:4px">ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</h3>
+<h3 style="font-size:19px;color:var(--gold2);margin-bottom:4px">ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</h3>
 <p class="sub">เรียนครบทั้ง 78 ใบ ตอนนี้เปิดแล้ว 9 บทแรกของเมเจอร์อาร์คานา (ไพ่ 0–VIII) โดยบท 0 The Fool เรียนฟรีได้ที่ห้องแม่หมอ ส่วนที่เหลือจะทยอยเปิดตามลำดับ</p>
 <ul class="lg">
 <li class="ok free"><a href="https://moonlight-city.clicksitepages.com/maemor-tarot-room#tonight"><b>0</b>The Fool · ไพ่คนโง่<span class="tag">เรียนฟรี · กดเข้าห้องแม่หมอ →</span></a></li>
@@ -131,8 +131,8 @@ a{color:inherit}
 <li><b>XX</b>Judgement</li><li><b>XXI</b>The World</li>
 </ul>
 <div class="key"><span class="a">เปิดแล้ว</span><span>กำลังจะเปิด</span></div>
-<h3 style="font-size:18px;color:var(--gold2);margin:30px 0 12px">ภาค 2 · ไมเนอร์อาร์คานา 56 ใบ</h3>
-<p style="color:var(--mute);font-size:16px;margin-bottom:12px">4 ชุด ชุดละ 14 ใบ (เอซถึง 10 และไพ่ราชสำนัก 4 ใบ) เรียนผ่านธาตุประจำชุดให้จำง่าย</p>
+<h3 style="font-size:19px;color:var(--gold2);margin:30px 0 12px">ภาค 2 · ไมเนอร์อาร์คานา 56 ใบ</h3>
+<p style="color:var(--mute);font-size:17px;margin-bottom:12px">4 ชุด ชุดละ 14 ใบ (เอซถึง 10 และไพ่ราชสำนัก 4 ใบ) เรียนผ่านธาตุประจำชุดให้จำง่าย</p>
 <ul class="lg">
 <li><b>WANDS</b>ไม้เท้า · ธาตุไฟ<span class="tag" style="color:var(--mute)">14 ใบ · กำลังจะเปิด</span></li>
 <li><b>CUPS</b>ถ้วย · ธาตุน้ำ<span class="tag" style="color:var(--mute)">14 ใบ · กำลังจะเปิด</span></li>
@@ -144,11 +144,11 @@ a{color:inherit}
 <style>
 .sample{border-radius:22px;padding:22px;background:linear-gradient(160deg,#1d2b63,#0f1838);border:1px solid rgba(217,178,95,.4)}
 .mock{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
-.tarot{aspect-ratio:2/3;border-radius:10px;border:2px solid var(--gold);background:linear-gradient(180deg,#27356f,#0d1530);display:grid;place-items:center;text-align:center;font:600 12px Cinzel,serif;color:var(--gold2);padding:6px}
-.tarot big{display:block;font-size:28px;margin-bottom:4px}
+.tarot{aspect-ratio:2/3;border-radius:10px;border:2px solid var(--gold);background:linear-gradient(180deg,#27356f,#0d1530);display:grid;place-items:center;text-align:center;font:600 13px Cinzel,serif;color:var(--gold2);padding:6px}
+.tarot big{display:block;font-size:30px;margin-bottom:4px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.chips span{padding:6px 12px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2);font-size:15px}
-.q{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(0,0,0,.25);font-size:16px}
+.chips span{padding:6px 12px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2);font-size:16px}
+.q{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(0,0,0,.25);font-size:17px}
 .q small{display:block;color:var(--mute)}
 </style>
 <section class="sec alt"><div class="wrap">
@@ -157,7 +157,7 @@ a{color:inherit}
 <p class="sub">ตัวอย่างการ์ดสรุปและแบบทดสอบจากบทที่ 1-8 (ตัวอย่างขอบเขตเนื้อหา ไม่ใช่คลิปเต็ม)</p>
 <div class="sample">
 <div class="mock"><div class="tarot"><div><big>VII</big>THE<br>CHARIOT</div></div>
-<div><h3 style="font-size:20px">รถศึก · ความมุ่งมั่นที่ไปถูกทาง</h3><p style="color:var(--mute);font-size:16px">ราศีกรกฎ · ดวงจันทร์</p>
+<div><h3 style="font-size:21px">รถศึก · ความมุ่งมั่นที่ไปถูกทาง</h3><p style="color:var(--mute);font-size:17px">ราศีกรกฎ · ดวงจันทร์</p>
 <div class="chips"><span>พุ่งทะยาน</span><span>ตั้งใจแน่วแน่</span><span>ชื่นชมระหว่างทาง</span></div></div></div>
 <div class="q"><small>แบบทดสอบข้อ 1</small>ไพ่รถศึกสอนให้ขับรถม้าอย่างไร จึงจะไปถูกทาง?<small style="margin-top:6px">→ ตื่นรู้อยู่เสมอ แล้วรถม้าจะไปถูกทาง</small></div>
 <div class="q"><small>สมุดถามใจ</small>1. เป้าหมายที่ฉันอยากไปให้ถึง<br>2. สิ่งสวย ๆ ริมทางที่ฉันชื่นชม</div>
@@ -169,12 +169,12 @@ a{color:inherit}
 .buy{border-radius:22px;padding:26px 22px;background:rgba(217,178,95,.08);border:1.5px solid var(--gold)}
 .steps{counter-reset:s;list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:12px}
 .steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
-.steps li::before{content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;background:var(--gold);color:#1a1a2e;display:grid;place-items:center;font:600 16px Prompt,sans-serif}
+.steps li::before{content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;background:var(--gold);color:#1a1a2e;display:grid;place-items:center;font:600 17px Prompt,sans-serif}
 .pkr{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:14px 16px;border-radius:14px;background:rgba(13,21,48,.6);border:1px solid rgba(255,255,255,.1);margin-top:10px}
-.pkr b{display:block;font:600 17px Prompt,sans-serif}.pkr span{color:var(--mute);font-size:15px}
-.pkr em{font:600 22px Prompt,sans-serif;font-style:normal;color:var(--gold2);white-space:nowrap}
-.promo{display:inline-block;font:500 15px Prompt,sans-serif;color:var(--gold2);border:1px solid var(--gold);border-radius:999px;padding:6px 14px;margin-bottom:4px}
-.pkr em s{display:block;font:400 14px Sarabun,sans-serif;color:var(--mute);text-align:right}
+.pkr b{display:block;font:600 18px Prompt,sans-serif}.pkr span{color:var(--mute);font-size:16px}
+.pkr em{font:600 23px Prompt,sans-serif;font-style:normal;color:var(--gold2);white-space:nowrap}
+.promo{display:inline-block;font:500 16px Prompt,sans-serif;color:var(--gold2);border:1px solid var(--gold);border-radius:999px;padding:6px 14px;margin-bottom:4px}
+.pkr em s{display:block;font:400 15px Sarabun,sans-serif;color:var(--mute);text-align:right}
 .pkr.best{border-color:var(--gold);background:rgba(217,178,95,.12)}
 </style>
 <section class="sec" id="buy"><div class="wrap">
@@ -187,7 +187,7 @@ a{color:inherit}
 <div class="pkr"><div><b>ภาค 2 · ไมเนอร์อาร์คานา 56 ใบ</b><span>4 ชุด ชุดละ 14 ใบ</span></div><em><s>1,190</s>890 ฿</em></div>
 <div class="pkr best"><div><b>ทั้งชุด 78 ใบ</b><span>คุ้มกว่าซื้อแยก 90 บาท</span></div><em><s>1,690</s>1,290 ฿</em></div>
 </div>
-<p style="color:var(--mute);font-size:15px;margin-top:10px">ทุกแพ็กเกจเรียนได้ตามที่เปิดแล้ว และได้รับบทใหม่ทุกบทที่ทยอยเปิดเพิ่มโดยไม่เสียเงินเพิ่ม · ผู้ที่ชำระเงินภายในวันที่ 31 ธันวาคม 2569 ได้ราคาเปิดตัว ราคาที่ทีมงานยืนยันในแชตคือราคาที่ใช้</p>
+<p style="color:var(--mute);font-size:16px;margin-top:10px">ทุกแพ็กเกจเรียนได้ตามที่เปิดแล้ว และได้รับบทใหม่ทุกบทที่ทยอยเปิดเพิ่มโดยไม่เสียเงินเพิ่ม · ผู้ที่ชำระเงินภายในวันที่ 31 ธันวาคม 2569 ได้ราคาเปิดตัว ราคาที่ทีมงานยืนยันในแชตคือราคาที่ใช้</p>
 <ol class="steps">
 <li><span>กดปุ่มด้านล่างเพื่อแอดไลน์ Moonlight City (@737bsjsf)</span></li>
 <li><span>พิมพ์ว่า “สนใจคอร์สไพ่ยิปซี” พร้อมบอกแพ็กเกจที่เลือก ทีมงานจะยืนยันยอดให้ชัดเจน</span></li>
@@ -200,12 +200,12 @@ a{color:inherit}
 
 <style>
 details{border-bottom:1px solid rgba(255,255,255,.12)}
-summary{min-height:56px;display:flex;align-items:center;cursor:pointer;font:500 17px Prompt,sans-serif;list-style:none;padding:8px 0}
+summary{min-height:56px;display:flex;align-items:center;cursor:pointer;font:500 18px Prompt,sans-serif;list-style:none;padding:8px 0}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";margin-left:auto;color:var(--gold);font-size:24px}
+summary::after{content:"+";margin-left:auto;color:var(--gold);font-size:25px}
 details[open] summary::after{content:"–"}
 details p{color:var(--mute);padding:0 0 16px}
-footer{padding:36px 0 56px;text-align:center;color:var(--mute);font-size:15px}
+footer{padding:36px 0 56px;text-align:center;color:var(--mute);font-size:16px}
 </style>
 <section class="sec alt"><div class="wrap">
 <div class="cin">คำถามที่พบบ่อย</div>
