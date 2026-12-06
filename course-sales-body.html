@@ -1,0 +1,207 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Prompt:wght@400;500;600&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* idea: a quiet night-study room — navy sky, one gold thread, ivory paper */
+:root{--navy:#0d1530;--navy2:#16214a;--gold:#d9b25f;--gold2:#f0d28a;--ivory:#f7f1e3;--mute:#b9bfd6;--r:18px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--ivory);font:400 16px/1.7 Sarabun,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:Prompt,sans-serif;line-height:1.35;font-weight:600}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.cin{font-family:Cinzel,serif;letter-spacing:.18em;color:var(--gold);font-size:13px;text-transform:uppercase}
+a{color:inherit}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1a2e;font:600 16px Prompt,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(217,178,95,.28)}
+.btn.ghost{background:none;border:1.5px solid var(--gold);color:var(--gold2);box-shadow:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.hero{position:relative;padding:56px 0 48px;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 0,#27356f 0,var(--navy) 65%)}
+.hero svg.stars{position:absolute;inset:0;width:100%;height:100%;opacity:.7;pointer-events:none}
+.hero h1{font-size:clamp(26px,6.5vw,40px);margin:14px 0 14px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p.lead{color:var(--mute);max-width:520px;margin:0 auto 26px}
+.hero .btns{display:grid;gap:12px;max-width:340px;margin:0 auto}
+.hero .note{font-size:14px;color:var(--mute);margin-top:16px}
+.moon{width:64px;height:64px;margin:0 auto 6px;display:block;animation:glow 6s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 14px rgba(240,210,138,.6))}}
+</style>
+<header class="hero">
+<svg class="stars" aria-hidden="true"><g fill="#f0d28a"><circle cx="8%" cy="18%" r="1.4"/><circle cx="22%" cy="55%" r="1"/><circle cx="35%" cy="12%" r="1.2"/><circle cx="64%" cy="22%" r="1"/><circle cx="82%" cy="14%" r="1.6"/><circle cx="92%" cy="48%" r="1"/><circle cx="12%" cy="82%" r="1.2"/><circle cx="76%" cy="78%" r="1"/></g></svg>
+<div class="wrap" style="position:relative">
+<svg class="moon" viewBox="0 0 64 64" aria-hidden="true"><path d="M44 8a26 26 0 1 0 12 40A22 22 0 0 1 44 8z" fill="#f0d28a"/></svg>
+<div class="cin">Moonlight Tarot</div>
+<h1>เรียนไพ่ยิปซีจากศูนย์<br>กับ<em>แม่หมอ</em> ทีละใบ ทีละคืน</h1>
+<p class="lead">เรียนไพ่ครบทั้งสำรับ 78 ใบ สำหรับคนที่ไม่เคยจับไพ่มาก่อน เริ่มจากเมเจอร์อาร์คานา 22 ใบ ต่อด้วยไมเนอร์อาร์คานา 56 ใบ แต่ละใบมีคลิปสอน ประวัติความเป็นมาของไพ่ แบบทดสอบ และสมุดบันทึก เรียนได้ตามจังหวะของตัวเอง</p>
+<div class="btns">
+<a class="btn" href="https://line.me/R/ti/p/@737bsjsf">สอบถาม / สั่งซื้อทาง LINE</a>
+<a class="btn ghost" href="#lessons">ดูบทเรียนทั้ง 78 ใบ</a>
+</div>
+<p class="note">แม่หมอในคอร์สนี้เป็นครูที่สร้างด้วยเอไอ · เนื้อหาเขียนและตรวจโดยทีม Moonlight Tarot</p>
+</div>
+</header>
+
+<style>
+.sec{padding:52px 0}
+.sec h2{font-size:clamp(21px,5vw,28px);margin:8px 0 12px}
+.sec p.sub{color:var(--mute);margin-bottom:24px}
+.alt{background:var(--navy2)}
+.cards{display:grid;gap:14px}
+.card{background:rgba(255,255,255,.05);border:1px solid rgba(217,178,95,.28);border-radius:var(--r);padding:20px}
+.card .ic{font-size:26px;line-height:1}
+.card h3{font-size:18px;margin:8px 0 4px;color:var(--gold2)}
+.card p{color:var(--mute);font-size:15px}
+@media(min-width:700px){.cards.c2{grid-template-columns:1fr 1fr}}
+</style>
+<section class="sec"><div class="wrap">
+<div class="cin">ผู้สอน · ผู้เรียน</div>
+<h2>เหมาะกับใคร</h2>
+<p class="sub">ไม่ต้องมีพื้นฐาน ไม่ต้องจำศัพท์ยาก แม่หมอจะพาอ่านไพ่ให้เหมือนเล่าเรื่อง</p>
+<div class="cards c2">
+<div class="card"><div class="ic">🌱</div><h3>คนที่เพิ่งเริ่ม</h3><p>อยากรู้ว่าไพ่แต่ละใบสื่อถึงอะไร อ่านภาพอย่างไร โดยไม่ต้องท่องจำ</p></div>
+<div class="card"><div class="ic">💬</div><h3>ลูกค้าบริการถามไพ่</h3><p>เคยถามแม่หมอแล้วอยากเข้าใจไพ่ด้วยตัวเอง ต่อยอดไปอ่านให้ตัวเองและคนใกล้ตัวได้</p></div>
+<div class="card"><div class="ic">📓</div><h3>คนชอบจดบันทึก</h3><p>ชอบใช้ไพ่เป็นเครื่องมือทบทวนใจ มีสมุดถามใจประจำบทให้เขียนตาม</p></div>
+<div class="card"><div class="ic">🛤️</div><h3>คนอยากต่อยอดเป็นอาชีพ</h3><p>ได้พื้นฐานครบทั้งสำรับ เป็นฐานต่อยอดไปอ่านไพ่ให้คนอื่นได้ในอนาคต</p></div>
+</div></div></section>
+
+<style>
+.inc{list-style:none;padding:0;display:grid;gap:12px}
+.inc li{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:var(--r);background:rgba(13,21,48,.6);border:1px solid rgba(255,255,255,.08)}
+.inc b{display:block;font:600 16px Prompt,sans-serif;color:var(--gold2)}
+.inc span{color:var(--mute);font-size:15px}
+.inc i{flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1a2e;display:grid;place-items:center;font:600 16px Cinzel,serif;font-style:normal}
+</style>
+<section class="sec alt"><div class="wrap">
+<div class="cin">ในแต่ละบทมีอะไร</div>
+<h2>หนึ่งบท = หนึ่งใบ เรียนจบในคืนเดียว</h2>
+<p class="sub">ทุกบทใช้รูปแบบเดียวกัน จึงเรียนต่อเนื่องได้ไม่งง</p>
+<ul class="inc">
+<li><i>1</i><div><b>คลิปสอนจากแม่หมอ ราว 4–5 นาที</b><span>ภาพไพ่ไรเดอร์–เวท ภาพประกอบ และคำบรรยายภาษาไทย ดูได้ทั้งมือถือ แท็บเล็ต และคอมพิวเตอร์ พร้อมข้อความถอดเสียงใต้คลิป</span></div></li>
+<li><i>2</i><div><b>ความหมายครบทุกมุม</b><span>ความหมายหลัก ธาตุ/ดาวประจำไพ่ ความหมายแบบเซน คำแนะนำ และตัวอย่างคำตอบเรื่องความรัก การเงิน การงาน สุขภาพ</span></div></li>
+<li><i>3</i><div><b>ประวัติความเป็นมาของไพ่ใบนั้น</b><span>ที่มาของภาพและชื่อไพ่ เรื่องราวเบื้องหลังสัญลักษณ์ ช่วยให้จำความหมายได้ง่ายและเข้าใจว่าทำไมภาพจึงเป็นแบบนี้</span></div></li>
+<li><i>4</i><div><b>ไพ่สรุป 1 หน้า + คำสำคัญ 3 คำ</b><span>การ์ดสำหรับเก็บไว้ทบทวนหรือแชร์ให้เพื่อน</span></div></li>
+<li><i>5</i><div><b>แบบทดสอบ 3 ข้อ พร้อมเฉลย</b><span>ทบทวนว่าเข้าใจจริงหรือยัง ไม่มีการตัดสินผิดถูกให้เครียด</span></div></li>
+<li><i>6</i><div><b>สมุดถามใจ (ใบงานประจำบท)</b><span>คำถามสั้น ๆ ให้เขียนตอบ เพื่อเชื่อมความหมายของไพ่เข้ากับชีวิตตัวเอง</span></div></li>
+<li><i>7</i><div><b>สมุดตราประทับ และใบประกาศ</b><span>ตอบแบบทดสอบถูกครบทุกบท รับใบประกาศ Moonlight Tarot ตามเงื่อนไขที่แจ้งไว้ในห้องแม่หมอ</span></div></li>
+</ul>
+</div></section>
+
+<style>
+.lg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;list-style:none;padding:0;margin-top:18px}
+@media(min-width:620px){.lg{grid-template-columns:repeat(3,1fr)}}
+.lg li{min-height:64px;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);font-size:14px;line-height:1.4;color:var(--mute);display:flex;flex-direction:column;justify-content:center}
+.lg li b{font:600 12px Cinzel,serif;letter-spacing:.12em;color:var(--mute)}
+.lg li.ok{border-color:rgba(217,178,95,.6);background:rgba(217,178,95,.09);color:var(--ivory)}
+.lg li.ok b{color:var(--gold2)}
+.tag{display:inline-block;font:500 11px Prompt,sans-serif;margin-top:3px;color:var(--gold2)}
+.key{display:flex;gap:16px;font-size:14px;color:var(--mute);margin-top:6px;flex-wrap:wrap}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;border:1px solid rgba(255,255,255,.25)}
+.key .a::before{background:rgba(217,178,95,.5);border-color:var(--gold)}
+</style>
+<section class="sec" id="lessons"><div class="wrap">
+<div class="cin">78 Cards</div>
+<h2>บทเรียนทั้งหมด</h2>
+<h3 style="font-size:17px;color:var(--gold2);margin-bottom:-6px">ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</h3>
+<p class="sub">เรียนครบทั้ง 78 ใบ ตอนนี้เปิดแล้ว 8 บทแรกของเมเจอร์อาร์คานา (ไพ่ 0–VII) ส่วนที่เหลือจะทยอยเปิดตามลำดับ</p>
+<ul class="lg">
+<li class="ok"><b>0</b>The Fool · ไพ่คนโง่<span class="tag">พร้อมเรียน</span></li>
+<li class="ok"><b>I</b>The Magician · นักเล่นกล<span class="tag">พร้อมเรียน</span></li>
+<li class="ok"><b>II</b>The High Priestess · ราชินีพระจันทร์<span class="tag">พร้อมเรียน</span></li>
+<li class="ok"><b>III</b>The Empress · จักรพรรดินี<span class="tag">พร้อมเรียน</span></li>
+<li class="ok"><b>IV</b>The Emperor · จักรพรรดิ<span class="tag">พร้อมเรียน</span></li>
+<li class="ok"><b>V</b>The Hierophant · พระสันตะปาปา<span class="tag">พร้อมเรียน</span></li>
+<li class="ok"><b>VI</b>The Lovers · คู่รัก<span class="tag">พร้อมเรียน</span></li>
+<li class="ok"><b>VII</b>The Chariot · รถศึก<span class="tag">พร้อมเรียน</span></li>
+<li><b>VIII</b>Strength</li><li><b>IX</b>The Hermit</li><li><b>X</b>Wheel of Fortune</li><li><b>XI</b>Justice</li>
+<li><b>XII</b>The Hanged Man</li><li><b>XIII</b>Death</li><li><b>XIV</b>Temperance</li><li><b>XV</b>The Devil</li>
+<li><b>XVI</b>The Tower</li><li><b>XVII</b>The Star</li><li><b>XVIII</b>The Moon</li><li><b>XIX</b>The Sun</li>
+<li><b>XX</b>Judgement</li><li><b>XXI</b>The World</li>
+</ul>
+<div class="key"><span class="a">เปิดแล้ว</span><span>กำลังจะเปิด</span></div>
+<h3 style="font-size:17px;color:var(--gold2);margin:30px 0 12px">ภาค 2 · ไมเนอร์อาร์คานา 56 ใบ</h3>
+<p style="color:var(--mute);font-size:15px;margin-bottom:12px">4 ชุด ชุดละ 14 ใบ (เอซถึง 10 และไพ่ราชสำนัก 4 ใบ) เรียนผ่านธาตุประจำชุดให้จำง่าย</p>
+<ul class="lg">
+<li><b>WANDS</b>ไม้เท้า · ธาตุไฟ<span class="tag" style="color:var(--mute)">14 ใบ · กำลังจะเปิด</span></li>
+<li><b>CUPS</b>ถ้วย · ธาตุน้ำ<span class="tag" style="color:var(--mute)">14 ใบ · กำลังจะเปิด</span></li>
+<li><b>SWORDS</b>ดาบ · ธาตุลม<span class="tag" style="color:var(--mute)">14 ใบ · กำลังจะเปิด</span></li>
+<li><b>PENTACLES</b>เหรียญ · ธาตุดิน<span class="tag" style="color:var(--mute)">14 ใบ · กำลังจะเปิด</span></li>
+</ul>
+</div></section>
+
+<style>
+.sample{border-radius:22px;padding:22px;background:linear-gradient(160deg,#1d2b63,#0f1838);border:1px solid rgba(217,178,95,.4)}
+.mock{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.tarot{aspect-ratio:2/3;border-radius:10px;border:2px solid var(--gold);background:linear-gradient(180deg,#27356f,#0d1530);display:grid;place-items:center;text-align:center;font:600 11px Cinzel,serif;color:var(--gold2);padding:6px}
+.tarot big{display:block;font-size:26px;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{padding:6px 12px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2);font-size:14px}
+.q{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(0,0,0,.25);font-size:15px}
+.q small{display:block;color:var(--mute)}
+</style>
+<section class="sec alt"><div class="wrap">
+<div class="cin">ตัวอย่างหน้าตาบทเรียน</div>
+<h2>ลองดูบท The Chariot</h2>
+<p class="sub">ตัวอย่างการ์ดสรุปและแบบทดสอบจากบทที่ 1-8 (ตัวอย่างขอบเขตเนื้อหา ไม่ใช่คลิปเต็ม)</p>
+<div class="sample">
+<div class="mock"><div class="tarot"><div><big>VII</big>THE<br>CHARIOT</div></div>
+<div><h3 style="font-size:19px">รถศึก · ความมุ่งมั่นที่ไปถูกทาง</h3><p style="color:var(--mute);font-size:15px">ราศีกรกฎ · ดวงจันทร์</p>
+<div class="chips"><span>พุ่งทะยาน</span><span>ตั้งใจแน่วแน่</span><span>ชื่นชมระหว่างทาง</span></div></div></div>
+<div class="q"><small>แบบทดสอบข้อ 1</small>ไพ่รถศึกสอนให้ขับรถม้าอย่างไร จึงจะไปถูกทาง?<small style="margin-top:6px">→ ตื่นรู้อยู่เสมอ แล้วรถม้าจะไปถูกทาง</small></div>
+<div class="q"><small>สมุดถามใจ</small>1. เป้าหมายที่ฉันอยากไปให้ถึง<br>2. สิ่งสวย ๆ ริมทางที่ฉันชื่นชม</div>
+</div>
+<div style="margin-top:18px"><a class="btn ghost" href="https://moonlight-city.clicksitepages.com/maemor-tarot-room">ลองเรียนบทตัวอย่างในห้องแม่หมอ</a></div>
+</div></section>
+
+<style>
+.buy{border-radius:22px;padding:26px 22px;background:rgba(217,178,95,.08);border:1.5px solid var(--gold)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:12px}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:0 0 32px;height:32px;border-radius:50%;background:var(--gold);color:#1a1a2e;display:grid;place-items:center;font:600 15px Prompt,sans-serif}
+.pkr{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:14px 16px;border-radius:14px;background:rgba(13,21,48,.6);border:1px solid rgba(255,255,255,.1);margin-top:10px}
+.pkr b{display:block;font:600 16px Prompt,sans-serif}.pkr span{color:var(--mute);font-size:14px}
+.pkr em{font:600 20px Prompt,sans-serif;font-style:normal;color:var(--gold2);white-space:nowrap}
+.pkr.best{border-color:var(--gold);background:rgba(217,178,95,.12)}
+</style>
+<section class="sec" id="buy"><div class="wrap">
+<div class="cin">วิธีสั่งซื้อ</div>
+<h2>สั่งซื้ออย่างสบายใจ ผ่าน LINE</h2>
+<div class="buy">
+<div class="pk">
+<div class="pkr"><div><b>ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</b><span>เปิดแล้ว 8 บท ที่เหลือทยอยเปิด</span></div><em>690 ฿</em></div>
+<div class="pkr"><div><b>ภาค 2 · ไมเนอร์อาร์คานา 56 ใบ</b><span>4 ชุด ชุดละ 14 ใบ</span></div><em>1,190 ฿</em></div>
+<div class="pkr best"><div><b>ทั้งชุด 78 ใบ</b><span>คุ้มกว่าซื้อแยก 190 บาท</span></div><em>1,690 ฿</em></div>
+</div>
+<p style="color:var(--mute);font-size:14px;margin-top:10px">ทุกแพ็กเกจเรียนได้ตามที่เปิดแล้ว และได้รับบทใหม่ทุกบทที่ทยอยเปิดเพิ่มโดยไม่เสียเงินเพิ่ม · ราคาอาจปรับในอนาคต ราคาที่ตกลงกับทีมงานในแชตคือราคาที่ใช้</p>
+<ol class="steps">
+<li><span>กดปุ่มด้านล่างเพื่อแอดไลน์ Moonlight City (@737bsjsf)</span></li>
+<li><span>พิมพ์ว่า “สนใจคอร์สไพ่ยิปซี” พร้อมบอกแพ็กเกจที่เลือก ทีมงานจะยืนยันยอดให้ชัดเจน</span></li>
+<li><span>ชำระเงินด้วย PromptPay ตาม QR ที่ทีมงานส่งให้ในแชต</span></li>
+<li><span>ทีมงานตรวจสลิปแล้วส่งลิงก์เข้าเรียนให้ทาง LINE</span></li>
+</ol>
+<a class="btn" href="https://line.me/R/ti/p/@737bsjsf">ทักทีมงานทาง LINE</a>
+</div>
+</div></section>
+
+<style>
+details{border-bottom:1px solid rgba(255,255,255,.12)}
+summary{min-height:56px;display:flex;align-items:center;cursor:pointer;font:500 16px Prompt,sans-serif;list-style:none;padding:8px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;color:var(--gold);font-size:22px}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 16px}
+footer{padding:36px 0 56px;text-align:center;color:var(--mute);font-size:14px}
+</style>
+<section class="sec alt"><div class="wrap">
+<div class="cin">คำถามที่พบบ่อย</div>
+<h2>ก่อนตัดสินใจ</h2>
+<details><summary>ต้องมีไพ่ของตัวเองไหม?</summary><p>ไม่จำเป็นสำหรับการเรียน เพราะในคลิปมีภาพไพ่ครบทุกใบ แต่ถ้ามีไพ่ไรเดอร์–เวทอยู่แล้วจะฝึกตามได้สนุกขึ้น</p></details>
+<details><summary>ครูในคลิปเป็นคนจริงหรือไม่?</summary><p>แม่หมอในคลิปสอนเป็นตัวละครที่สร้างด้วยเอไอ เนื้อหาและบทสอนจัดทำโดยทีม Moonlight Tarot เราบอกตรง ๆ เพื่อให้คุณตัดสินใจได้อย่างสบายใจ ส่วนบริการถามไพ่ 59/100 บาท แม่หมอตัวจริงเป็นผู้เปิดไพ่เอง</p></details>
+<details><summary>เรียนจบแล้วอ่านไพ่ให้คนอื่นได้ไหม?</summary><p>จะเข้าใจความหมายของไพ่ครบทั้ง 78 ใบและเล่าเรื่องจากไพ่ได้ แต่คอร์สนี้เป็นระดับเริ่มต้น การอ่านไพ่เพื่อเป็นอาชีพจะมีคอร์สต่อยอดแยกต่างหาก</p></details>
+<details><summary>ไพ่ทำนายอนาคตได้แน่นอนไหม?</summary><p>ไพ่เป็นเครื่องมือช่วยคิดและทบทวนใจ ไม่ใช่คำตัดสินที่แน่นอน เรื่องสุขภาพ กฎหมาย และการเงิน ควรปรึกษาผู้เชี่ยวชาญเสมอ</p></details>
+<details><summary>เรียนได้กี่ครั้ง ดูซ้ำได้ไหม?</summary><p>รายละเอียดการเข้าถึงและระยะเวลา ทีมงานจะแจ้งก่อนชำระเงิน</p></details>
+</div></section>
+
+<footer><div class="wrap">
+<div class="cin" style="margin-bottom:6px">Moonlight Tarot</div>
+<p>ส่วนหนึ่งของ <a href="https://moonlight-city.clicksitepages.com/moonlight-city" style="color:var(--gold2)">Moonlight City</a> · LINE OA @737bsjsf</p>
+<p style="margin-top:8px">เนื้อหาในคอร์สผลิตด้วยเอไอและตรวจโดยทีมงาน</p>
+</div></footer>
