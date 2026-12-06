@@ -14,6 +14,7 @@ a{color:inherit}
 .btn.ghost{background:none;border:1.5px solid var(--gold);color:var(--gold2);box-shadow:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<div id="mt-course" style="display:block;width:100%;flex:0 0 100%;max-width:100%">
 <style>
 .hero{position:relative;padding:56px 0 48px;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 0,#27356f 0,var(--navy) 65%)}
 .hero svg.stars{position:absolute;inset:0;width:100%;height:100%;opacity:.7;pointer-events:none}
@@ -21,11 +22,18 @@ a{color:inherit}
 .hero h1 em{font-style:normal;color:var(--gold2)}
 .hero p.lead{color:var(--mute);max-width:520px;margin:0 auto 26px}
 .hero .btns{display:grid;gap:12px;max-width:340px;margin:0 auto}
+.hero .fan{display:flex;justify-content:center;align-items:flex-end;margin:0 auto 28px;height:176px}
+.hero .fan img{width:96px;height:auto;border-radius:8px;border:2px solid var(--gold);box-shadow:0 14px 30px rgba(0,0,0,.55);background:var(--ivory)}
+.hero .fan img:nth-child(1){transform:rotate(-9deg) translateY(10px);margin-right:-14px}
+.hero .fan img:nth-child(2){transform:translateY(-6px);z-index:2;width:108px}
+.hero .fan img:nth-child(3){transform:rotate(9deg) translateY(10px);margin-left:-14px}
+@media(prefers-reduced-motion:no-preference){.hero .fan img{animation:fl 7s ease-in-out infinite}.hero .fan img:nth-child(2){animation-delay:-2s}.hero .fan img:nth-child(3){animation-delay:-4s}}
+@keyframes fl{50%{translate:0 -5px}}
+.sec h3+.sub{margin-top:10px}
 .hero .note{font-size:14px;color:var(--mute);margin-top:16px}
 .moon{width:64px;height:64px;margin:0 auto 6px;display:block;animation:glow 6s ease-in-out infinite}
 @keyframes glow{50%{filter:drop-shadow(0 0 14px rgba(240,210,138,.6))}}
 </style>
-<div id="mt-course" style="display:block;width:100%;flex:0 0 100%;max-width:100%">
 <header class="hero">
 <svg class="stars" aria-hidden="true"><g fill="#f0d28a"><circle cx="8%" cy="18%" r="1.4"/><circle cx="22%" cy="55%" r="1"/><circle cx="35%" cy="12%" r="1.2"/><circle cx="64%" cy="22%" r="1"/><circle cx="82%" cy="14%" r="1.6"/><circle cx="92%" cy="48%" r="1"/><circle cx="12%" cy="82%" r="1.2"/><circle cx="76%" cy="78%" r="1"/></g></svg>
 <div class="wrap" style="position:relative">
@@ -33,6 +41,8 @@ a{color:inherit}
 <div class="cin">Moonlight Tarot</div>
 <h1>เรียนไพ่ยิปซีจากศูนย์<br>กับ<em>แม่หมอ</em> ทีละใบ ทีละคืน</h1>
 <p class="lead">เรียนไพ่ครบทั้งสำรับ 78 ใบ สำหรับคนที่ไม่เคยจับไพ่มาก่อน เริ่มจากเมเจอร์อาร์คานา 22 ใบ ต่อด้วยไมเนอร์อาร์คานา 56 ใบ แต่ละใบมีคลิปสอน ประวัติความเป็นมาของไพ่ แบบทดสอบ และสมุดบันทึก เรียนได้ตามจังหวะของตัวเอง</p>
+<div class="fan" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/nutnitippr1-ship-it/moonlight-music@80580f2/cards/ar00.jpg" alt="" width="240" height="402" loading="eager"><img src="https://cdn.jsdelivr.net/gh/nutnitippr1-ship-it/moonlight-music@80580f2/cards/ar08.jpg" alt="" width="240" height="414"><img src="https://cdn.jsdelivr.net/gh/nutnitippr1-ship-it/moonlight-music@80580f2/cards/ar07.jpg" alt="" width="240" height="415"></div>
+
 <div class="btns">
 <a class="btn" href="https://line.me/R/ti/p/@737bsjsf">สอบถาม / สั่งซื้อทาง LINE</a>
 <a class="btn ghost" href="#lessons">ดูบทเรียนทั้ง 78 ใบ</a>
@@ -102,8 +112,8 @@ a{color:inherit}
 <section class="sec" id="lessons"><div class="wrap">
 <div class="cin">78 Cards</div>
 <h2>บทเรียนทั้งหมด</h2>
-<h3 style="font-size:17px;color:var(--gold2);margin-bottom:-6px">ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</h3>
-<p class="sub">เรียนครบทั้ง 78 ใบ ตอนนี้เปิดแล้ว 8 บทแรกของเมเจอร์อาร์คานา (ไพ่ 0–VII) โดยบท 0 The Fool เรียนฟรีได้ที่ห้องแม่หมอ ส่วนที่เหลือจะทยอยเปิดตามลำดับ</p>
+<h3 style="font-size:17px;color:var(--gold2);margin-bottom:4px">ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</h3>
+<p class="sub">เรียนครบทั้ง 78 ใบ ตอนนี้เปิดแล้ว 9 บทแรกของเมเจอร์อาร์คานา (ไพ่ 0–VIII) โดยบท 0 The Fool เรียนฟรีได้ที่ห้องแม่หมอ ส่วนที่เหลือจะทยอยเปิดตามลำดับ</p>
 <ul class="lg">
 <li class="ok free"><a href="https://moonlight-city.clicksitepages.com/maemor-tarot-room#tonight"><b>0</b>The Fool · ไพ่คนโง่<span class="tag">เรียนฟรี · กดเข้าห้องแม่หมอ →</span></a></li>
 <li class="ok"><b>I</b>The Magician · นักเล่นกล<span class="tag">พร้อมเรียน</span></li>
@@ -113,7 +123,7 @@ a{color:inherit}
 <li class="ok"><b>V</b>The Hierophant · พระสันตะปาปา<span class="tag">พร้อมเรียน</span></li>
 <li class="ok"><b>VI</b>The Lovers · คู่รัก<span class="tag">พร้อมเรียน</span></li>
 <li class="ok"><b>VII</b>The Chariot · รถศึก<span class="tag">พร้อมเรียน</span></li>
-<li><b>VIII</b>Strength</li><li><b>IX</b>The Hermit</li><li><b>X</b>Wheel of Fortune</li><li><b>XI</b>Justice</li>
+<li class="ok"><b>VIII</b>Strength · พลัง<span class="tag">พร้อมเรียน</span></li><li><b>IX</b>The Hermit</li><li><b>X</b>Wheel of Fortune</li><li><b>XI</b>Justice</li>
 <li><b>XII</b>The Hanged Man</li><li><b>XIII</b>Death</li><li><b>XIV</b>Temperance</li><li><b>XV</b>The Devil</li>
 <li><b>XVI</b>The Tower</li><li><b>XVII</b>The Star</li><li><b>XVIII</b>The Moon</li><li><b>XIX</b>The Sun</li>
 <li><b>XX</b>Judgement</li><li><b>XXI</b>The World</li>
@@ -171,7 +181,7 @@ a{color:inherit}
 <div class="buy">
 <p class="promo">ราคาเปิดตัว ถึง 31 ธันวาคม 2569 · หลังจากนั้นกลับเป็นราคาปกติ</p>
 <div class="pk">
-<div class="pkr"><div><b>ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</b><span>เปิดแล้ว 8 บท ที่เหลือทยอยเปิด</span></div><em><s>690</s>490 ฿</em></div>
+<div class="pkr"><div><b>ภาค 1 · เมเจอร์อาร์คานา 22 ใบ</b><span>เปิดแล้ว 9 บท ที่เหลือทยอยเปิด</span></div><em><s>690</s>490 ฿</em></div>
 <div class="pkr"><div><b>ภาค 2 · ไมเนอร์อาร์คานา 56 ใบ</b><span>4 ชุด ชุดละ 14 ใบ</span></div><em><s>1,190</s>890 ฿</em></div>
 <div class="pkr best"><div><b>ทั้งชุด 78 ใบ</b><span>คุ้มกว่าซื้อแยก 90 บาท</span></div><em><s>1,690</s>1,290 ฿</em></div>
 </div>
