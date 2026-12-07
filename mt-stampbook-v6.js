@@ -26,7 +26,7 @@ function save(){try{localStorage.setItem("mt_stamps",JSON.stringify(done))}catch
 function has(i){return done.indexOf(i)>-1}
 function renderQuest(){
  var g=R.getElementById("grid");g.innerHTML="";
- N.forEach(function(n,i){var d=document.createElement("div");var open=i<8;d.className="st"+(has(i)?" on":(open?" next":""));
+ N.forEach(function(n,i){var d=document.createElement("div");var open=i<9;d.className="st"+(has(i)?" on":(open?" next":""));
   d.innerHTML="<b>"+n[0]+"</b><span>"+n[1]+"</span><span class='m'>"+(has(i)?"✦":(open?"▶":"🔒"))+"</span>";
   if(open&&!has(i)){d.onclick=function(){openQuiz(i)}}g.appendChild(d)});
  R.getElementById("pc").textContent=done.length+" / 22";
