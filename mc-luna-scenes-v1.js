@@ -142,7 +142,7 @@ return function(t,au){var beat=au&&!au.paused?.35+.25*Math.pow(Math.max(0,Math.s
  g.restore();g.restore();
  var q=g.createLinearGradient(0,1500,0,1580);q.addColorStop(0,'rgba(14,16,36,0)');q.addColorStop(1,'#0e1024');g.fillStyle=q;g.fillRect(0,1500,1080,80);
  g.textAlign='center';g.fillStyle='#f7ead0';g.font='bold 54px sans-serif';g.fillText(E.title,540,1638);g.fillStyle='#e8c77e';g.font='30px sans-serif';g.fillText('ลูน่า · Moonlight City',540,1686)}}
-var ALL=CFGS.map(function(c){return c.title}).concat(EXTRA.map(function(e){return e.title}));
+var tm,ALL=CFGS.map(function(c){return c.title}).concat(EXTRA.map(function(e){return e.title}));
 var cur=0,live=null,own=null,ov,cv,draw,raf=0,t0=0,cache={},ch;
 function img(f){var i=new Image();i.src=BASE+f;return i}
 function idx(a){var u=(a&&(a.currentSrc||a.src))||'';for(var i=0;i<3;i++)if(u.indexOf(FILES[i])>-1)return i;for(var j=0;j<EXTRA.length;j++)if(EXTRA[j].file&&u.indexOf(EXTRA[j].file)>-1)return 3+j;return -1}
@@ -157,8 +157,8 @@ function show(i){cur=i;draw=scene(i);ov.querySelector('select').value=i}
 function playing(){return (radioOn()&&radio()===cur)||(!!live&&!live.paused&&idx(live)===cur)}
 function file(){return cur<3?FILES[cur]:EXTRA[cur-3].file}
 function toggle(){var M=window.MoonlightMusic;
- if(playing()){if(radioOn()&&M)M.pause();if(live&&!live.paused)live.pause();return}
- if(M&&M.playByTitle){if(own)own.pause();M.playByTitle(ALL[cur]);setTimeout(function(){if(!playing())mine()},900)}else mine()}
+ clearTimeout(tm);if(playing()){if(radioOn()&&M)M.pause();if(live&&!live.paused)live.pause();return}
+ if(M&&M.playByTitle){if(own)own.pause();M.playByTitle(ALL[cur]);clearTimeout(tm);tm=setTimeout(function(){if(!playing())mine()},900)}else mine()}
 function mine(){var f=file();if(!f){alert('เพลงนี้เล่นได้จาก Moonlight Radio ที่หน้าหลักของเมืองค่ะ');return}if(!own)own=new Audio();if(idx(own)!==cur)own.src=MUSIC+f+'.mp3';own.play().catch(function(){})}
 function pick(i){var was=playing();if(was){var M=window.MoonlightMusic;if(radioOn()&&M)M.pause();if(live&&!live.paused)live.pause()}show(i);if(was)toggle()}
 function loop(ms){if(!ov||ov.hidden)return;if(!t0)t0=ms;var t=(ms-t0)/1000,el=live&&!live.paused&&idx(live)===cur?live:null;draw(t,el||(playing()?{paused:false,currentTime:t,duration:180}:null));
