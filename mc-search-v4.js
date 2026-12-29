@@ -1,5 +1,6 @@
 (function () {
-  if (window.__mcSearch) return;
+  if (window.__mcSearch4) return;
+  window.__mcSearch4 = true;
   window.__mcSearch = true;
 
   var LINE = 'https://line.me/R/ti/p/@737bsjsf';
